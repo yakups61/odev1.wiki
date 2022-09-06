@@ -26,6 +26,6 @@
             Şirketi</a></li>
 </ul>
 <h3>En Sevdiğim Araba</h3>
-<img src="images/rs6.jpeg" height="300" width="600">
+<img src="https://www.tuningblog.eu/en/categories/cars-from-az/widebody-audi-rs6-avant-248388/" height="300" width="600">
 <p><strong>Rs6 Audi</strong>'nin station wagon formundaki spor arabasıdır kütlesine göre kendisinden beklenmeyecek
     derecede sportif ve sınıfından beklenmeyecek kadar kullanışlıdır.</p>
